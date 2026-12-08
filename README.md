@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** |RAGUL B | **Reg. No.:** |212225240112 |
+| **Name:** |ASHFAK N | **Reg. No.:** |212225230022 |
 |---|---|---|---|
 | **Date** | 30/11/26 | **Batch** | 26OD2248 |
 ---
